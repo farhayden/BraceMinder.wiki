@@ -1,3 +1,7 @@
 Welcome to the BraceMinder wiki!
 
-https://github.com/farhayden/Bruxism-Reminder-App/files/12364020/uml-use-case-diagram-for-reminder-app.pdf
+# Project Description
+
+## UML Use Case Diagram
+
+[uml-use-case-diagram-for-reminder-app.pdf](https://github.com/farhayden/BraceMinder/files/13172118/uml-use-case-diagram-for-reminder-app.pdf)
