@@ -6,19 +6,21 @@ BraceMinder is a mobile application aimed at serving young orthidontics patients
 
 ## The Goal
 
-We have been instructed by our product manager/team leader Hamza Bennelli to work on his application that is tailored to health professionals in the dental industry to analyse data that has been recorded on the Mr EMG sensor. This sensor is attached to the patients skin at the location of the Masseter muscle to detect when this musscle is at high levels of tension. With this data professionals and practitioners can track the times at when patients may be prone to suffering from Bruxism. 
+We have been instructed by our product manager/team leader Hamza Bennelli to create a mobile application that is tailored to staff and patients of the orthodontics department at University of Otago. This application is to provide a platform for the patients to have daily push notification reminders on their devices to encourage better oral health habits.
 
-Our Job is to make the application more user friendly by:
+Our Job is to:
 
-- Increasing the performance of the application (currently takes four or more seconds to load the data onto the GUI from the csv file)
+- Develop the application as per the clients design choices.
 
-- Adding mouse wheel zoom in and out to make navagation of the data a more pleasant experience.
+- Develop the application's features and functionalites as per the clients use cases.
 
-- Making the radio buttons work on the application to choose between the different data types to display on the graph ( ` Raw-EMG `, ` MVC-Percentage ` and ` Adjusted-MVC ` )
+Features include:
 
-- Enabling users to edit the patients details, update the ` csv ` from the web application's ` GUI `, download a new ` csv ` file with the patients details changed.
+- A way to capture progress through photographs the user takes of their braces.
 
-- Print detailed line graphs at half an hour intervals to a pdf document for future analysis by the user.
+- Reminders a user can configure to be alerted to for various oral health disciplines.
+
+- User login functionality
 
 ## Product Owners
 
