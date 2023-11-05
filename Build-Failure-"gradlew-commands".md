@@ -12,19 +12,19 @@ https://docs.gradle.org/current/userguide/command_line_interface.html
 
 ## Helpful Terminal Commands
 
-- Change to the directory where the ` gradlew ` commands can be issued 
+### Change to the directory where the ` gradlew ` commands can be issued 
 
 ` cd android `
 
-- Clean build of the gradle
+### Clean build of the gradle
 
 ` ./gradlew clean ` or ` gradlew clean `
 
-- Create a ` shadowJar ` file
+### Create a ` shadowJar ` file
 
 ` ./gradlew shadowJar ` or ` gradlew shadowJar `
 
-- Updating dependencies
+### Updating dependencies
 
 ` compileJava `
 
