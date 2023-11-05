@@ -10,3 +10,22 @@ Below are a few commands that may help resole build failure issues using ` gradl
 
 https://docs.gradle.org/current/userguide/command_line_interface.html
 
+## Helpful Terminal Commands
+
+- Change to the directory where the ` gradlew ` commands can be issued 
+
+` cd android `
+
+- Clean build of the gradle
+
+` ./gradlew clean ` or ` gradlew clean `
+
+- Create a ` shadowJar ` file
+
+` ./gradlew shadowJar ` or ` gradlew shadowJar `
+
+- Updating dependencies
+
+` compileJava `
+
+
